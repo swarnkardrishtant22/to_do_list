@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-image: url("./Soft Lavender Waves Background.png");
+    font-family: 'Poppins', sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: whitesmoke;
+    border-radius: 30px;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#b2,
+#b3 {
+    display: flex;
+    gap: 30px;
+}
+
+a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    width: 100px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #d6c3ee;
+}
+
+a:hover {
+    transition: 0.5s;
+    background: linear-gradient(
+        170deg,
+        #f5eaff,
+        #a783d6
+    );
+}
+
+#b3 i {
+    font-size: 30px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bx1 {
+    height: 500px;
+    width: 400px;
+    background-color: transparent;
+    margin-top: 80px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 2px solid rgb(113, 17, 181);
+}
+
+.bx1:hover {
+    transition: 0.2s;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+}
+
+input {
+    margin: 0 20px;
+    margin-top: 10px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid rgb(113, 17, 181);
+    font-family: 'Poppins', sans-serif;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    width: 180px;
+    margin: 0 20px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid rgb(113, 17, 181);
+    background-color: white;
+}
+
+.bx2 {
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(113, 17, 181);
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.bx2::-webkit-scrollbar {
+    display: none; 
+}
+
+.bxli {
+    display: flex;
+    flex-direction: column;
+}
+
+.item {
+    background: linear-gradient(
+        170deg,
+        #f5eaff,
+        #a783d6
+    );
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 0 10px 10px;
+}
+
+.item h3 {
+    padding: 10px;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
